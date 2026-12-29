@@ -1,0 +1,8 @@
+{
+  "name": "consent-events",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./src/index.js",
+  "scripts": { "test": "node --test" }
+}
